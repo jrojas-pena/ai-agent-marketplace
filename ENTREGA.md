@@ -1,16 +1,30 @@
 # Entrega de fase 1
 
 - **Caso** AI Agent Marketplace.
-- **Versión** 0.1.0.
+- **Versión** 0.1.0 (código verificado en el commit `37026ac157a03103daeeeb197943617fa48693ab`).
+- **Fecha** 3 de diciembre de 2026.
 - **Integrante** Juan Diego Rojas.
 - **Identificador de empaquetado** `juan-diego-rojas` (provisional).
-- **Repositorio del grupo** [AI Agent Marketplace](https://github.com/jrojas-pena/ai-agent-marketplace). Publicación de esta versión pendiente.
+- **Repositorio del grupo** [AI Agent Marketplace](https://github.com/jrojas-pena/ai-agent-marketplace).
 
 ## Instalación y datos de prueba
 
 Copie `.env.example` a `.env` y ejecute `docker compose up --build -d --wait`. El [README.md](README.md) incluye las seis cuentas ficticias, las variables y el recorrido de los cinco módulos. Los importes de los formularios y de la API se introducen en centavos de USD.
 
+## Cuentas de prueba
+
+Cada cuenta comienza con USD 20. Los correos y las contraseñas de esta tabla corresponden al entorno ficticio configurado con `.env.example`.
+
+| Rol | Correos | Contraseña |
+|---|---|---|
+| Administrador | admin@plantilla.test | `ADMIN_PASSWORD` (admin123) |
+| Administrador | admin2@marketplace.test | `SEED_PASSWORD` (prueba123) |
+| Desarrollador | dev1@marketplace.test y dev2@marketplace.test | `SEED_PASSWORD` |
+| Empresa | empresa1@marketplace.test y empresa2@marketplace.test | `SEED_PASSWORD` |
+
 ## Estado de los módulos
+
+Los cinco módulos están completos según el recorrido de aceptación descrito en el README.
 
 | Módulo | Funcionalidad implementada |
 |---|---|
